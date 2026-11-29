@@ -78,11 +78,40 @@ I start with an offer. It contains the file name, size, and SHA-256 checksum. On
 
 [Earlier FLUX interface](assets/portfolio/flux-preview.jpg)
 
+### FLUX audio pipeline
+
 I use Chrome’s tab capture to get audio from the YouTube tab you choose. Web Audio turns that stream into frequency data, and Three.js uses it to move the particles and the circular spectrum. The track artwork sets the colors.
+
+```mermaid
+flowchart TD
+  A["Selected YouTube tab"] --> B["Chrome tab audio capture"]
+  B --> C["Web Audio frequency frames"]
+  C --> D["Three.js visualization"]
+  A --> E["Video metadata and artwork"]
+  E --> F["Visualization colors"]
+  F --> D
+```
+
+Captured audio drives the spectrum, while video artwork supplies its colors.
+
+### Lyric timing
 
 I keep a separate clock for playback. The app uses the video position, chapter offset, and playback rate to find the current lyric or caption. The public demo gives you a quick way to see the spectrum using the bundled Phase Zero loop.
 
-[Read the audio and lyric synchronization notes](https://github.com/Pranav-Teja-Aluvala/FLUX#how-it-works).
+```mermaid
+flowchart TD
+  A["YouTube video position"] --> B["Player clock sample"]
+  C["Playback rate and sample timestamp"] --> B
+  D["Chapter start offset"] --> B
+  B --> E["Current track position"]
+  F["Timed lyric lines"] --> G["Select active line"]
+  E --> G
+  G --> H["Highlight lyric"]
+```
+
+The player position, playback rate, and chapter offset determine the active lyric line.
+
+[Read the full FLUX documentation](https://github.com/Pranav-Teja-Aluvala/FLUX#readme).
 
 </details>
 
