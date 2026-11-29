@@ -40,14 +40,34 @@
 
 <br>
 
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/project-drop-mobile.svg">
-  <img src="assets/project-drop.svg" width="100%" alt="DROP. Share files, links, and notes in a temporary two-device room. The host approves pairing; both devices compare a verification code before sending. WebRTC carries the transfer, and the receiver checks the file before saving.   React · TypeScript · Node.js · WebRTC. Direct-only public beta. Some networks require a relay. Real-device and cross-network certification, independent security review, and capacity testing remain pending. Avoid sensitive files during the beta.">
-</picture>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p><img src="assets/portfolio/drop-mark.svg" width="30" alt=""> <strong><a href="https://github.com/Pranav-Teja-Aluvala/Drop">DROP</a></strong></p>
+      <a href="https://github.com/Pranav-Teja-Aluvala/Drop"><img src="assets/portfolio/drop-preview.jpg" width="420" alt="DROP interface preview"></a>
+      <p>Move a file, link or note between your devices in a temporary browser room.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><img src="assets/portfolio/flux-mark.svg" width="30" alt=""> <strong><a href="https://github.com/Pranav-Teja-Aluvala/FLUX">FLUX</a></strong></p>
+      <a href="https://github.com/Pranav-Teja-Aluvala/FLUX"><img src="assets/portfolio/flux-preview.jpg" width="420" alt="FLUX interface preview"></a>
+      <p>A YouTube listening theater with audio-reactive visuals and synced lyrics.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><img src="assets/portfolio/repovision-mark.svg" width="30" alt=""> <strong><a href="https://github.com/Pranav-Teja-Aluvala/Repovision">Repovision</a></strong></p>
+      <a href="https://github.com/Pranav-Teja-Aluvala/Repovision"><img src="assets/portfolio/repovision-preview.jpg" width="420" alt="Repovision interface preview"></a>
+      <p>Explore source code with a local workspace, a navigable code map, and answers linked to source lines.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><img src="assets/portfolio/portfolio-mark.svg" width="30" alt=""> <strong>Personal portfolio</strong></p>
+      <img src="assets/portfolio/portfolio-preview.jpg" width="420" alt="Personal portfolio interface preview">
+      <p>My projects, write-ups, learning archive, and résumé in one place.</p>
+    </td>
+  </tr>
+</table>
 
-<br>
-
-<p><a href="https://github.com/Pranav-Teja-Aluvala/Drop"><img src="assets/link-code.svg" width="215" alt="Explore DROP code"></a> <a href="https://drop-devs-52b0.vercel.app"><img src="assets/link-demo.svg" width="215" alt="Try the DROP beta"></a> <a href="https://github.com/Pranav-Teja-Aluvala/Drop/blob/main/SECURITY.md"><img src="assets/link-security.svg" width="215" alt="Security notes"></a></p>
+<p><a href="https://dropem.vercel.app/app">Open DROP</a> · <a href="https://pranav-teja-aluvala.github.io/FLUX/#demo">Play the FLUX demo</a> · <a href="https://pranav-teja-aluvala.github.io/Repovision/">Explore Repovision</a></p>
 
 <br>
 
