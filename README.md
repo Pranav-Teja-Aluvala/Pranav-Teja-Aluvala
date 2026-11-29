@@ -40,54 +40,128 @@
 
 <br>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <p><img src="assets/portfolio/drop-mark.svg" width="30" alt=""> <strong><a href="https://github.com/Pranav-Teja-Aluvala/Drop">DROP</a></strong></p>
-      <a href="https://github.com/Pranav-Teja-Aluvala/Drop"><img src="assets/portfolio/drop-preview.jpg" width="420" alt="DROP interface preview"></a>
-      <p>Move a file, link or note between your devices in a temporary browser room.</p>
-    </td>
-    <td width="50%" valign="top">
-      <p><img src="assets/portfolio/flux-mark.svg" width="30" alt=""> <strong><a href="https://github.com/Pranav-Teja-Aluvala/FLUX">FLUX</a></strong></p>
-      <a href="https://github.com/Pranav-Teja-Aluvala/FLUX"><img src="assets/portfolio/flux-preview.jpg" width="420" alt="FLUX interface preview"></a>
-      <p>A YouTube listening theater with audio-reactive visuals and synced lyrics.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><img src="assets/portfolio/repovision-mark.svg" width="30" alt=""> <strong><a href="https://github.com/Pranav-Teja-Aluvala/Repovision">Repovision</a></strong></p>
-      <a href="https://github.com/Pranav-Teja-Aluvala/Repovision"><img src="assets/portfolio/repovision-preview.jpg" width="420" alt="Repovision interface preview"></a>
-      <p>Explore source code with a local workspace, a navigable code map, and answers linked to source lines.</p>
-    </td>
-    <td width="50%" valign="top">
-      <p><img src="assets/portfolio/portfolio-mark.svg" width="30" alt=""> <strong>Personal portfolio</strong></p>
-      <img src="assets/portfolio/portfolio-preview.jpg" width="420" alt="Personal portfolio interface preview">
-      <p>My projects, write-ups, learning archive, and résumé in one place.</p>
-    </td>
-  </tr>
-</table>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/portfolio/project-drop-mobile.svg">
+  <img src="assets/portfolio/project-drop.svg" width="100%" alt="DROP. Move a file, link or note between your devices in a temporary browser room. Scan a QR code, approve the second device and send. Built with TypeScript, WebRTC, Node.js, Web Crypto.">
+</picture>
 
-<p><a href="https://dropem.vercel.app/app">Open DROP</a> · <a href="https://pranav-teja-aluvala.github.io/FLUX/#demo">Play the FLUX demo</a> · <a href="https://pranav-teja-aluvala.github.io/Repovision/">Explore Repovision</a></p>
+<p><a href="https://github.com/Pranav-Teja-Aluvala/Drop"><img src="assets/portfolio/link-source.svg" width="178" alt="Source code"></a> <a href="https://dropem.vercel.app/app"><img src="assets/portfolio/link-drop.svg" width="178" alt="Open DROP"></a></p>
+
+<details>
+<summary>DROP screenshots and build notes</summary>
+
+![DROP interface](assets/portfolio/drop-local-preview.jpg)
+
+[Earlier DROP interface](assets/portfolio/drop-preview.jpg)
+
+I built DROP for the moment when a file is on one device and needs to be on another. The first device creates a room, and the second joins with a QR code or a short code. The room owner approves each new device. Once the browsers connect, files and chat travel over an ordered WebRTC data channel.
+
+I start with an offer. It contains the file name, size, and SHA-256 checksum. Once the receiver accepts, the sender streams chunks of up to 16 KiB and waits when the data channel’s buffer fills.
+
+[Read the build notes and diagrams](https://github.com/Pranav-Teja-Aluvala/Drop#build-notes).
+
+</details>
 
 <br>
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/project-rage-replay-mobile.svg">
-  <img src="assets/project-rage-replay.svg" width="100%" alt="Rage Replay. A one-button arcade game. Jump the spikes, race your previous attempts, and share your best ghost.">
+  <source media="(max-width: 600px)" srcset="assets/portfolio/project-flux-mobile.svg">
+  <img src="assets/portfolio/project-flux.svg" width="100%" alt="FLUX. A listening theater for YouTube. Audio from the active tab drives a circular spectrum while timed lyrics follow the track. Built with React, TypeScript, Web Audio, Three.js.">
 </picture>
 
-<p><a href="https://github.com/Pranav-Teja-Aluvala/RageReplay"><img src="assets/link-code.svg" width="215" alt="Explore RageReplay code"></a> <a href="https://pranav-teja-aluvala.github.io/RageReplay/"><img src="assets/link-play.svg" width="215" alt="Play Rage Replay"></a></p>
+<p><a href="https://github.com/Pranav-Teja-Aluvala/FLUX"><img src="assets/portfolio/link-source.svg" width="178" alt="Source code"></a> <a href="https://pranav-teja-aluvala.github.io/FLUX/#demo"><img src="assets/portfolio/link-flux.svg" width="178" alt="Play FLUX demo"></a></p>
+
+<details>
+<summary>FLUX screenshots and build notes</summary>
+
+![FLUX interface](assets/portfolio/flux-local-preview.jpg)
+
+[Earlier FLUX interface](assets/portfolio/flux-preview.jpg)
+
+I use Chrome’s tab capture to get audio from the YouTube tab you choose. Web Audio turns that stream into frequency data, and Three.js uses it to move the particles and the circular spectrum. The track artwork sets the colors.
+
+I keep a separate clock for playback. The app uses the video position, chapter offset, and playback rate to find the current lyric or caption. The public demo gives you a quick way to see the spectrum using the bundled Phase Zero loop.
+
+[Read the audio and lyric synchronization notes](https://github.com/Pranav-Teja-Aluvala/FLUX#how-it-works).
+
+</details>
 
 <br>
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/project-voltrelay-mobile.svg">
-  <img src="assets/project-voltrelay.svg" width="100%" alt="VoltRelay Energy. A notebook exploring a battery-swapping network: station outages, battery health, and support-ticket patterns. A chunked cleaning workflow processes swap events and saves cleaned data as Parquet. 3,877,013 swap-event rows in saved output The dataset had opinions about RAM. Python · pandas · Matplotlib. Exploratory analysis. Source datasets are not included in the repository; completion-event labels need alignment before affected revenue and retention outputs can support conclusions.">
+  <source media="(max-width: 600px)" srcset="assets/portfolio/project-repovision-mobile.svg">
+  <img src="assets/portfolio/project-repovision.svg" width="100%" alt="Repovision. A local-first repository explorer with a navigable code map, interview practice, and answers linked to source lines. Built with React 19, TypeScript, Vite, D3, Python, FastAPI, NetworkX.">
 </picture>
+
+<p><a href="https://github.com/Pranav-Teja-Aluvala/Repovision"><img src="assets/portfolio/link-source.svg" width="178" alt="Source code"></a> <a href="https://pranav-teja-aluvala.github.io/Repovision/"><img src="assets/portfolio/link-repovision.svg" width="178" alt="Explore Repovision"></a></p>
+
+<details>
+<summary>Repovision screenshots and build notes</summary>
+
+![Repovision interface](assets/portfolio/repovision-local-preview.jpg)
+
+[Earlier Repovision interface](assets/portfolio/repovision-preview.jpg)
+
+I built Repovision to help me get oriented in a codebase. It opens a local folder, a public GitHub ref, or the bundled Waypoint example, then loads a size-limited snapshot into memory. The overview pulls its description and setup instructions from the README when available, with manifest metadata as a fallback for the description.
+
+I walk Python syntax trees to find definitions, imports, calls, and supported route decorators. FastAPI serves that shared NetworkX graph to the React workspace, where I use D3 for the code map. Non-Python files are still browsable, and dynamic calls can leave gaps in the Python graph.
+
+[Read the build notes and diagrams](https://github.com/Pranav-Teja-Aluvala/Repovision#build-notes).
+
+</details>
 
 <br>
 
-<a href="https://github.com/Pranav-Teja-Aluvala/gradient-data-analytics-hackathon-2026"><img src="assets/link-analysis.svg" width="215" alt="Explore VoltRelay analysis"></a>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/portfolio/project-portfolio-mobile.svg">
+  <img src="assets/portfolio/project-portfolio.svg" width="100%" alt="Personal Portfolio. A personal site with an interactive portrait, project galleries, a learning archive, and the Orbit navigation workspace. Built with JavaScript, Node.js, GSAP, CSS, SVG.">
+</picture>
+
+<p><a href="assets/portfolio/portfolio-local-preview.jpg"><img src="assets/portfolio/link-portfolio-preview.svg" width="178" alt="Portfolio screenshot"></a> <a href="https://pranav-teja-aluvala.github.io/Pranav-Teja-Aluvala/certs.html"><img src="assets/portfolio/link-archive.svg" width="178" alt="Learning archive"></a></p>
+
+<details>
+<summary>Personal Portfolio screenshots and build notes</summary>
+
+![Personal Portfolio interface](assets/portfolio/portfolio-local-preview.jpg)
+
+[Earlier Personal Portfolio interface](assets/portfolio/portfolio-preview.jpg)
+
+## Building pages from shared data
+
+I use a small Node build to turn my profile, projects, and shared components into HTML. Each page has its own address, so you can send someone straight to a project or the recruiter view. I can also update a project in one place and use the same details across the site.
+
+```mermaid
+flowchart TD
+  A["Profile and project data"] --> B["Node static build"]
+  C["Shared page components"] --> B
+  D["Navigation command data"] --> B
+  B --> E["Directly addressable HTML pages"]
+  B --> F["Orbit command registry"]
+  G["Local images, diagrams and fonts"] --> E
+```
+
+Shared data and page components produce directly addressable HTML pages and an Orbit command registry.
+
+## Getting around with Orbit
+
+I built Orbit as a shortcut to the same pages. You can open it with Ctrl K or Cmd K, type a page name, and follow the matching command. Both Orbit and the command reference read from the same registry.
+
+```mermaid
+sequenceDiagram
+  participant U as Visitor
+  participant O as Orbit dialog
+  participant R as Command registry
+  U->>O: Open with Ctrl K or Cmd K
+  U->>O: Type a command or page name
+  O->>R: Filter matching commands
+  R-->>O: Matching destinations
+  U->>O: Choose and press Enter
+  O->>U: Navigate to the selected page
+```
+
+A command is matched against the registry before the browser opens its destination.
+
+</details>
 
 <br>
 

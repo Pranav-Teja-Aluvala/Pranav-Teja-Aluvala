@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 354" role="img">
+<title>Personal Portfolio</title>
+<desc>A personal site with an interactive portrait, project galleries, a learning archive, and the Orbit navigation workspace. Stack: JavaScript, Node.js, GSAP, CSS, SVG.</desc>
+<style>
+text{fill:#3a301d} .mono{font-family:Consolas,'Liberation Mono',monospace} .body{font-family:system-ui,sans-serif}
+@media(prefers-reduced-motion:no-preference){.glint{animation:glow 5s ease-in-out infinite} @keyframes glow{50%{opacity:.25}}}
+</style>
+<defs>
+  <pattern id="card-grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 16V0h16" fill="none" stroke="#d6c8a9" stroke-opacity=".22"/></pattern>
+  <clipPath id="card-clip"><rect x="1" y="1" width="496" height="337" rx="15"/></clipPath>
+</defs>
+<rect x="12" y="12" width="496" height="337" rx="15" fill="#d6c8a9" opacity=".43"/>
+<rect x="1" y="1" width="496" height="337" rx="15" fill="#faf8f2"/>
+<g clip-path="url(#card-clip)">
+  <rect x="1" y="1" width="496" height="49" fill="#ece3ce"/>
+  <rect x="1" y="1" width="496" height="337" fill="url(#card-grid)"/>
+  <path d="M1 49H496" fill="none" stroke="#d6c8a9"/>
+</g>
+<rect x="1" y="1" width="496" height="337" rx="15" fill="none" stroke="#d6c8a9"/>
+<text x="28" y="32" class="mono" letter-spacing="1.2" font-size="15">04 / PERSONAL SITE</text>
+<text x="28" y="116" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="43">Personal Portfolio</text>
+<text class="body" font-size="18"><tspan x="28" y="153">My projects, build notes,</tspan><tspan x="28" y="175">résumé and learning archive,</tspan><tspan x="28" y="197">with Orbit shortcuts.</tspan></text>
+<g transform="translate(28 224)"><rect width="113" height="30" rx="7" fill="#f4eddd" stroke="#d6c8a9"/><text x="11" y="20.5" font-size="15" class="mono">JavaScript</text></g><g transform="translate(149 224)"><rect width="86" height="30" rx="7" fill="#f4eddd" stroke="#d6c8a9"/><text x="11" y="20.5" font-size="15" class="mono">Node.js</text></g><g transform="translate(243 224)"><rect width="59" height="30" rx="7" fill="#f4eddd" stroke="#d6c8a9"/><text x="11" y="20.5" font-size="15" class="mono">GSAP</text></g><g transform="translate(310 224)"><rect width="50" height="30" rx="7" fill="#f4eddd" stroke="#d6c8a9"/><text x="11" y="20.5" font-size="15" class="mono">CSS</text></g><g transform="translate(368 224)"><rect width="50" height="30" rx="7" fill="#f4eddd" stroke="#d6c8a9"/><text x="11" y="20.5" font-size="15" class="mono">SVG</text></g>
+<g transform="translate(420 78)">
+  <rect x="-9" y="-9" width="73" height="73" rx="13" fill="#f4eddd" stroke="#d6c8a9"/>
+  <svg width="55" height="55" viewBox="0 0 48 48"><rect width="48" height="48" rx="10" fill="#101723"/><path fill="#f3f5f8" fill-rule="evenodd" d="M9 13h6v2c2-2 4-3 7-3 7 0 11 5 11 12s-5 12-11 12c-3 0-5-1-7-3v9H9zm12 5c-4 0-6 2-6 6s2 6 6 6 6-2 6-6-2-6-6-6z"/><path fill="#e7c787" d="M35 29h6v6h-6z"/></svg>
+  <path class="glint" fill="#8a7044" d="M59 -18 l2 8 8 2 -8 2 -2 8 -2 -8 -8 -2 8 -2z"/>
+</g>
+</svg>

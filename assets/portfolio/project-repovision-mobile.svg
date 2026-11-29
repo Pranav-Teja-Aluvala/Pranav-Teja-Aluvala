@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 354" role="img">
+<title>Repovision</title>
+<desc>A local-first repository explorer with a navigable code map, interview practice, and answers linked to source lines. Stack: React 19, TypeScript, Vite, D3, Python, FastAPI, NetworkX.</desc>
+<style>
+text{fill:#173b3c} .mono{font-family:Consolas,'Liberation Mono',monospace} .body{font-family:system-ui,sans-serif}
+@media(prefers-reduced-motion:no-preference){.glint{animation:glow 5s ease-in-out infinite} @keyframes glow{50%{opacity:.25}}}
+</style>
+<defs>
+  <pattern id="card-grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 16V0h16" fill="none" stroke="#b6d1ce" stroke-opacity=".22"/></pattern>
+  <clipPath id="card-clip"><rect x="1" y="1" width="496" height="337" rx="15"/></clipPath>
+</defs>
+<rect x="12" y="12" width="496" height="337" rx="15" fill="#b6d1ce" opacity=".43"/>
+<rect x="1" y="1" width="496" height="337" rx="15" fill="#f8fbfa"/>
+<g clip-path="url(#card-clip)">
+  <rect x="1" y="1" width="496" height="49" fill="#d8e9e7"/>
+  <rect x="1" y="1" width="496" height="337" fill="url(#card-grid)"/>
+  <path d="M1 49H496" fill="none" stroke="#b6d1ce"/>
+</g>
+<rect x="1" y="1" width="496" height="337" rx="15" fill="none" stroke="#b6d1ce"/>
+<text x="28" y="32" class="mono" letter-spacing="1.2" font-size="15">03 / DEVELOPER TOOL</text>
+<text x="28" y="116" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="43">Repovision</text>
+<text class="body" font-size="18"><tspan x="28" y="153">Explore your codebase as a</tspan><tspan x="28" y="175">map and trace answers back</tspan><tspan x="28" y="197">to a file and line number.</tspan></text>
+<g transform="translate(28 224)"><rect width="95" height="30" rx="7" fill="#e5f0ed" stroke="#b6d1ce"/><text x="11" y="20.5" font-size="15" class="mono">React 19</text></g><g transform="translate(131 224)"><rect width="113" height="30" rx="7" fill="#e5f0ed" stroke="#b6d1ce"/><text x="11" y="20.5" font-size="15" class="mono">TypeScript</text></g><g transform="translate(252 224)"><rect width="59" height="30" rx="7" fill="#e5f0ed" stroke="#b6d1ce"/><text x="11" y="20.5" font-size="15" class="mono">Vite</text></g><g transform="translate(319 224)"><rect width="41" height="30" rx="7" fill="#e5f0ed" stroke="#b6d1ce"/><text x="11" y="20.5" font-size="15" class="mono">D3</text></g><g transform="translate(368 224)"><rect width="77" height="30" rx="7" fill="#e5f0ed" stroke="#b6d1ce"/><text x="11" y="20.5" font-size="15" class="mono">Python</text></g><g transform="translate(28 260)"><rect width="86" height="30" rx="7" fill="#e5f0ed" stroke="#b6d1ce"/><text x="11" y="20.5" font-size="15" class="mono">FastAPI</text></g><g transform="translate(122 260)"><rect width="95" height="30" rx="7" fill="#e5f0ed" stroke="#b6d1ce"/><text x="11" y="20.5" font-size="15" class="mono">NetworkX</text></g>
+<g transform="translate(420 78)">
+  <rect x="-9" y="-9" width="73" height="73" rx="13" fill="#e5f0ed" stroke="#b6d1ce"/>
+  <svg width="55" height="55" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="field" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#242863"/><stop offset="1" stop-color="#15152f"/>
+    </linearGradient>
+    <linearGradient id="facet" x2="1" y2="1">
+      <stop stop-color="#e7f2ff"/><stop offset="1" stop-color="#9a9fff"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="62" height="62" rx="15" fill="url(#field)" stroke="#5558a2" stroke-width="2"/>
+  <path fill="url(#facet)" fill-rule="evenodd" d="M17 47V22l15-9 15 9v11l-7 4 9 10h-9L29 35v-5l11-6-8-4-8 5v22z"/>
+  <path d="M30 47V39l6 8z" fill="#6ce9d4"/>
+  <circle cx="50" cy="15" r="2" fill="#a2fff0"/>
+</svg>
+  <path class="glint" fill="#45837d" d="M59 -18 l2 8 8 2 -8 2 -2 8 -2 -8 -8 -2 8 -2z"/>
+</g>
+</svg>

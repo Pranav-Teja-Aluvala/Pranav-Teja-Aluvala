@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 354" role="img">
+<title>FLUX</title>
+<desc>A listening theater for YouTube. Audio from the active tab drives a circular spectrum while timed lyrics follow the track. Stack: React, TypeScript, Web Audio, Three.js.</desc>
+<style>
+text{fill:#352754} .mono{font-family:Consolas,'Liberation Mono',monospace} .body{font-family:system-ui,sans-serif}
+@media(prefers-reduced-motion:no-preference){.glint{animation:glow 5s ease-in-out infinite} @keyframes glow{50%{opacity:.25}}}
+</style>
+<defs>
+  <pattern id="card-grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 16V0h16" fill="none" stroke="#c8bbde" stroke-opacity=".22"/></pattern>
+  <clipPath id="card-clip"><rect x="1" y="1" width="496" height="337" rx="15"/></clipPath>
+</defs>
+<rect x="12" y="12" width="496" height="337" rx="15" fill="#c8bbde" opacity=".43"/>
+<rect x="1" y="1" width="496" height="337" rx="15" fill="#fbf8fc"/>
+<g clip-path="url(#card-clip)">
+  <rect x="1" y="1" width="496" height="49" fill="#e6ddf3"/>
+  <rect x="1" y="1" width="496" height="337" fill="url(#card-grid)"/>
+  <path d="M1 49H496" fill="none" stroke="#c8bbde"/>
+</g>
+<rect x="1" y="1" width="496" height="337" rx="15" fill="none" stroke="#c8bbde"/>
+<text x="28" y="32" class="mono" letter-spacing="1.2" font-size="15">02 / AUDIO &amp; VISUALIZATION</text>
+<text x="28" y="116" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="43">FLUX</text>
+<text class="body" font-size="18"><tspan x="28" y="153">A YouTube listening theater</tspan><tspan x="28" y="175">with audio-reactive visuals</tspan><tspan x="28" y="197">and synced lyrics.</tspan></text>
+<g transform="translate(28 224)"><rect width="68" height="30" rx="7" fill="#eee7f7" stroke="#c8bbde"/><text x="11" y="20.5" font-size="15" class="mono">React</text></g><g transform="translate(104 224)"><rect width="113" height="30" rx="7" fill="#eee7f7" stroke="#c8bbde"/><text x="11" y="20.5" font-size="15" class="mono">TypeScript</text></g><g transform="translate(225 224)"><rect width="104" height="30" rx="7" fill="#eee7f7" stroke="#c8bbde"/><text x="11" y="20.5" font-size="15" class="mono">Web Audio</text></g><g transform="translate(337 224)"><rect width="95" height="30" rx="7" fill="#eee7f7" stroke="#c8bbde"/><text x="11" y="20.5" font-size="15" class="mono">Three.js</text></g>
+<g transform="translate(420 78)">
+  <rect x="-9" y="-9" width="73" height="73" rx="13" fill="#eee7f7" stroke="#c8bbde"/>
+  <svg width="55" height="55" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="audio" x1=".15" y1="1" x2=".95" y2=".05">
+      <stop stop-color="#867bff"/><stop offset=".55" stop-color="#8ad6ff"/><stop offset="1" stop-color="#fff3ca"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="62" height="62" rx="15" fill="#10121f" stroke="#3c4262" stroke-width="2"/>
+  <circle cx="32" cy="32" r="21" fill="none" stroke="#737fa5" stroke-width=".8" stroke-dasharray="1 2.5"/>
+  <path d="M10 33h8l5-9 5 18 6-25 6 22 5-6h9" fill="none" stroke="url(#audio)" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M20 48c6 4 13 5 19 2M45 16a19 19 0 0 1 5 5" fill="none" stroke="#b2bbec" stroke-width="1.3" stroke-linecap="round"/>
+</svg>
+  <path class="glint" fill="#7863a3" d="M59 -18 l2 8 8 2 -8 2 -2 8 -2 -8 -8 -2 8 -2z"/>
+</g>
+</svg>

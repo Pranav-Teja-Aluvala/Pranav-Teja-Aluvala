@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 288" role="img">
+<title>DROP</title>
+<desc>Move a file, link or note between your devices in a temporary browser room. Scan a QR code, approve the second device and send. Stack: TypeScript, WebRTC, Node.js, Web Crypto.</desc>
+<style>
+text{fill:#172d4e} .mono{font-family:Consolas,'Liberation Mono',monospace} .body{font-family:system-ui,sans-serif}
+@media(prefers-reduced-motion:no-preference){.glint{animation:glow 5s ease-in-out infinite} @keyframes glow{50%{opacity:.25}}}
+</style>
+<defs>
+  <pattern id="card-grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 16V0h16" fill="none" stroke="#b7c9e0" stroke-opacity=".22"/></pattern>
+  <clipPath id="card-clip"><rect x="1" y="1" width="984" height="271" rx="15"/></clipPath>
+</defs>
+<rect x="12" y="12" width="984" height="271" rx="15" fill="#b7c9e0" opacity=".43"/>
+<rect x="1" y="1" width="984" height="271" rx="15" fill="#f8fafc"/>
+<g clip-path="url(#card-clip)">
+  <rect x="1" y="1" width="984" height="50" fill="#dbe6f7"/>
+  <rect x="1" y="1" width="984" height="271" fill="url(#card-grid)"/>
+  <path d="M1 50H984" fill="none" stroke="#b7c9e0"/>
+</g>
+<rect x="1" y="1" width="984" height="271" rx="15" fill="none" stroke="#b7c9e0"/>
+<text x="34" y="32" class="mono" letter-spacing="1.2" font-size="14">01 / BROWSER UTILITY</text>
+<text x="34" y="118" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="57">DROP</text>
+<text class="body" font-size="23"><tspan x="34" y="158">Move files, links and notes between your</tspan><tspan x="34" y="187">devices in a temporary browser room.</tspan></text>
+<g transform="translate(34 207)"><rect width="117" height="30" rx="7" fill="#e9f1fc" stroke="#b7c9e0"/><text x="11" y="20.5" font-size="15" class="mono">TypeScript</text></g><g transform="translate(159 207)"><rect width="79.80000000000001" height="30" rx="7" fill="#e9f1fc" stroke="#b7c9e0"/><text x="11" y="20.5" font-size="15" class="mono">WebRTC</text></g><g transform="translate(246.8 207)"><rect width="89.10000000000001" height="30" rx="7" fill="#e9f1fc" stroke="#b7c9e0"/><text x="11" y="20.5" font-size="15" class="mono">Node.js</text></g><g transform="translate(343.90000000000003 207)"><rect width="117" height="30" rx="7" fill="#e9f1fc" stroke="#b7c9e0"/><text x="11" y="20.5" font-size="15" class="mono">Web Crypto</text></g>
+<g transform="translate(830 74)">
+  <rect x="-9" y="-9" width="122" height="122" rx="13" fill="#e9f1fc" stroke="#b7c9e0"/>
+  <svg width="104" height="104" viewBox="0 0 120 144"><defs><linearGradient id="a" x2="1" y2="1"><stop stop-color="#25d6ed"/><stop offset="1" stop-color="#1243ff"/></linearGradient><linearGradient id="b" x2=".7" y2="1"><stop stop-color="#3423ff"/><stop offset="1" stop-color="#bc9bff"/></linearGradient><linearGradient id="c" x2="1" y2="1"><stop stop-color="#eeeaff"/><stop offset="1" stop-color="#ad87ff"/></linearGradient></defs><path fill="url(#a)" d="M27 3C-2-8-8 41 18 58c24 17 43 5 64-2 17-6 32 2 35 20 8-31-7-54-34-64Z"/><path fill="url(#c)" d="M117 76c-2 22-16 35-36 47L51 81c26-25 61-40 66-5Z"/><path fill="url(#b)" d="M51 77C31 86 8 100 12 120c4 25 28 31 47 17l40-31c6-26-20-43-48-29Z"/></svg>
+  <path class="glint" fill="#5876a4" d="M108 -18 l2 8 8 2 -8 2 -2 8 -2 -8 -8 -2 8 -2z"/>
+</g>
+</svg>
