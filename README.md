@@ -3,7 +3,7 @@
   <img src="assets/header.svg" width="100%" alt="Teaching machines to learn. Still learning myself. Open to internships.">
 </picture>
 
-[Try DROP](https://dropem.vercel.app/app) · [Explore Repovision](https://github.com/Pranav-Teja-Aluvala/Repovision/blob/main/docs/waypoint.md) · [See shipment model results](https://github.com/Pranav-Teja-Aluvala/shipment-delay-risk#data-and-results)
+[Try DROP](https://dropem.vercel.app/app) · [Explore Repovision](https://pranav-teja-aluvala.github.io/Repovision/waypoint.html) · [See shipment model results](https://github.com/Pranav-Teja-Aluvala/shipment-delay-risk#data-and-results)
 
 <br>
 
@@ -97,6 +97,10 @@ flowchart TD
 Captured audio drives the spectrum, while video artwork supplies its colors.
 
 ### Lyric timing
+
+![FLUX timing study showing a seek to nine seconds and playback at double speed](assets/portfolio/flux-timing.gif)
+
+This silent test recording uses FLUX’s spectrum renderer and timed-line selector with a synthetic frequency sweep and four labeled cues. Watch the highlighted cue change when playback jumps to nine seconds and advances at double speed.
 
 I keep a separate clock for playback. The app uses the video position, chapter offset, and playback rate to find the current lyric or caption. The public demo gives you a quick way to see the spectrum using the bundled Phase Zero loop.
 
