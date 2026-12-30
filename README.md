@@ -3,6 +3,8 @@
   <img src="assets/header.svg" width="100%" alt="Teaching machines to learn. Still learning myself. Open to internships.">
 </picture>
 
+[Try DROP](https://dropem.vercel.app/app) · [Explore Repovision](https://github.com/Pranav-Teja-Aluvala/Repovision/blob/main/docs/waypoint.md) · [See shipment model results](https://github.com/Pranav-Teja-Aluvala/shipment-delay-risk#data-and-results)
+
 <br>
 
 <p align="center">
@@ -58,7 +60,7 @@ I built DROP for the moment when a file is on one device and needs to be on anot
 
 I start with an offer. It contains the file name, size, and SHA-256 checksum. Once the receiver accepts, the sender streams chunks of up to 16 KiB and waits when the data channel’s buffer fills.
 
-[Read the build notes and diagrams](https://github.com/Pranav-Teja-Aluvala/Drop#build-notes).
+[Read the build notes and diagrams](https://github.com/Pranav-Teja-Aluvala/Drop/blob/main/docs/architecture.md).
 
 </details>
 
@@ -227,3 +229,7 @@ A command is matched against the registry before the browser opens its destinati
 <br>
 
 <p align="center"><a href="mailto:pranavteja.aluvala@gmail.com?subject=Internship%20Opportunity"><img src="assets/link-talk.svg" width="215" alt="Email about internships"></a></p>
+
+### Open-source contributions
+
+My Griptape pull requests cover [activity schema defaults](https://github.com/griptape-ai/griptape/pull/2531) and [loading Data Lake assets by path](https://github.com/griptape-ai/griptape/pull/2532).
