@@ -17,7 +17,7 @@ text{fill:#3a301d} .mono{font-family:Consolas,'Liberation Mono',monospace} .body
   <path d="M1 50H984" fill="none" stroke="#d6c8a9"/>
 </g>
 <rect x="1" y="1" width="984" height="271" rx="15" fill="none" stroke="#d6c8a9"/>
-<text x="34" y="32" class="mono" letter-spacing="1.2" font-size="14">04 / PERSONAL SITE</text>
+<text x="34" y="32" class="mono" letter-spacing="1.2" font-size="14">03 / PERSONAL SITE</text>
 <text x="34" y="118" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="57">Personal Portfolio</text>
 <text class="body" font-size="23"><tspan x="34" y="158">My projects, build notes, résumé and</tspan><tspan x="34" y="187">learning archive, with Orbit shortcuts.</tspan></text>
 <g transform="translate(34 207)"><rect width="117" height="30" rx="7" fill="#f4eddd" stroke="#d6c8a9"/><text x="11" y="20.5" font-size="15" class="mono">JavaScript</text></g><g transform="translate(159 207)"><rect width="89.10000000000001" height="30" rx="7" fill="#f4eddd" stroke="#d6c8a9"/><text x="11" y="20.5" font-size="15" class="mono">Node.js</text></g><g transform="translate(256.1 207)"><rect width="61.2" height="30" rx="7" fill="#f4eddd" stroke="#d6c8a9"/><text x="11" y="20.5" font-size="15" class="mono">GSAP</text></g><g transform="translate(325.3 207)"><rect width="51.900000000000006" height="30" rx="7" fill="#f4eddd" stroke="#d6c8a9"/><text x="11" y="20.5" font-size="15" class="mono">CSS</text></g><g transform="translate(385.20000000000005 207)"><rect width="51.900000000000006" height="30" rx="7" fill="#f4eddd" stroke="#d6c8a9"/><text x="11" y="20.5" font-size="15" class="mono">SVG</text></g>
