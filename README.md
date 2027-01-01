@@ -3,7 +3,11 @@
   <img src="assets/header.svg" width="100%" alt="Teaching machines to learn. Still learning myself. Open to internships.">
 </picture>
 
-[Try DROP](https://dropem.vercel.app/app) · [Explore Repovision](https://pranav-teja-aluvala.github.io/Repovision/waypoint.html) · [See shipment model results](https://github.com/Pranav-Teja-Aluvala/shipment-delay-risk#data-and-results)
+<p align="center">
+<a href="https://dropem.vercel.app/app"><img src="assets/portfolio/link-intro-drop.svg" width="168" alt="Try DROP"></a>
+<a href="https://pranav-teja-aluvala.github.io/Repovision/waypoint.html"><img src="assets/portfolio/link-intro-repovision.svg" width="168" alt="Explore Repovision"></a>
+<a href="https://github.com/Pranav-Teja-Aluvala/shipment-delay-risk#data-and-results"><img src="assets/portfolio/link-intro-shipment-results.svg" width="230" alt="See shipment model results"></a>
+</p>
 
 <br>
 
