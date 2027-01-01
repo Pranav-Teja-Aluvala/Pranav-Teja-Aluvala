@@ -67,63 +67,6 @@ I start with an offer. It contains the file name, size, and SHA-256 checksum. On
 <br>
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/portfolio/project-flux-mobile.svg">
-  <img src="assets/portfolio/project-flux.svg" width="100%" alt="FLUX. A listening theater for YouTube. Audio from the active tab drives a circular spectrum while timed lyrics follow the track. Built with React, TypeScript, Web Audio, Three.js.">
-</picture>
-
-<p><a href="https://github.com/Pranav-Teja-Aluvala/FLUX"><img src="assets/portfolio/link-source.svg" width="178" alt="Source code"></a> <a href="https://pranav-teja-aluvala.github.io/FLUX/#demo"><img src="assets/portfolio/link-flux.svg" width="178" alt="Play FLUX demo"></a></p>
-
-<details>
-<summary>FLUX screenshots and build notes</summary>
-
-![FLUX interface](assets/portfolio/flux-local-preview.jpg)
-
-[Earlier FLUX interface](assets/portfolio/flux-preview.jpg)
-
-### FLUX audio pipeline
-
-I use Chrome’s tab capture to get audio from the YouTube tab you choose. Web Audio turns that stream into frequency data, and Three.js uses it to move the particles and the circular spectrum. The track artwork sets the colors.
-
-```mermaid
-flowchart TD
-  A["Selected YouTube tab"] --> B["Chrome tab audio capture"]
-  B --> C["Web Audio frequency frames"]
-  C --> D["Three.js visualization"]
-  A --> E["Video metadata and artwork"]
-  E --> F["Visualization colors"]
-  F --> D
-```
-
-Captured audio drives the spectrum, while video artwork supplies its colors.
-
-### Lyric timing
-
-![FLUX timing study showing a seek to nine seconds and playback at double speed](assets/portfolio/flux-timing.gif)
-
-This silent test recording uses FLUX’s spectrum renderer and timed-line selector with a synthetic frequency sweep and four labeled cues. Watch the highlighted cue change when playback jumps to nine seconds and advances at double speed.
-
-I keep a separate clock for playback. The app uses the video position, chapter offset, and playback rate to find the current lyric or caption. The public demo gives you a quick way to see the spectrum using the bundled Phase Zero loop.
-
-```mermaid
-flowchart TD
-  A["YouTube video position"] --> B["Player clock sample"]
-  C["Playback rate and sample timestamp"] --> B
-  D["Chapter start offset"] --> B
-  B --> E["Current track position"]
-  F["Timed lyric lines"] --> G["Select active line"]
-  E --> G
-  G --> H["Highlight lyric"]
-```
-
-The player position, playback rate, and chapter offset determine the active lyric line.
-
-[Read the full FLUX documentation](https://github.com/Pranav-Teja-Aluvala/FLUX#readme).
-
-</details>
-
-<br>
-
-<picture>
   <source media="(max-width: 600px)" srcset="assets/portfolio/project-repovision-mobile.svg">
   <img src="assets/portfolio/project-repovision.svg" width="100%" alt="Repovision. A local-first repository explorer with a navigable code map, interview practice, and answers linked to source lines. Built with React 19, TypeScript, Vite, D3, Python, FastAPI, NetworkX.">
 </picture>
